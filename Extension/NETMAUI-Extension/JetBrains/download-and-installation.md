@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Download and Installation of .NET MAUI Plugins for JetBrains Rider | Syncfusion®
+title: Installation of .NET MAUI Plugins for JetBrains Rider | Syncfusion®
 description: Learn how to download and install the Syncfusion® .NET MAUI plugins from the JetBrains Marketplace or from disk in JetBrains Rider.
 platform: extension
 control: Syncfusion Extensions

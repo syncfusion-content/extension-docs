@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Overview of Syncfusion® .NET MAUI Plugins for JetBrains Rider | Syncfusion®
-description: Learn about the Syncfusion® .NET MAUI plugins for JetBrains Rider, which create .NET MAUI applications with Syncfusion® components and add ready-to-use UI Kit templates.
+title: .NET MAUI Plugins for JetBrains Rider Overview | Syncfusion®
+description: Explore Syncfusion .NET MAUI Plugins for JetBrains Rider to create .NET MAUI apps with Syncfusion components and UI Kit templates.
 platform: extension
 control: Syncfusion Extensions
 documentation: ug

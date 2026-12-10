@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Create a Syncfusion® .NET MAUI Project in JetBrains Rider | Syncfusion®
+title: Create a .NET MAUI Project in JetBrains Rider | Syncfusion®
 description: Learn how to create a .NET MAUI application with Syncfusion® .NET MAUI components by using the Template Studio wizard in JetBrains Rider.
 platform: extension
 control: Syncfusion Extensions
