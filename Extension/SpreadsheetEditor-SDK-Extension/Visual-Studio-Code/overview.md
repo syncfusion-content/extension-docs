@@ -17,6 +17,5 @@ The Syncfusion® Spreadsheet Editor SDK Extension provides the following support
 
 [Project Template](create-project): Creates Syncfusion® Spreadsheet Editor SDK applications for the Blazor and .NET MAUI platforms with the required configuration for development with the Syncfusion® Spreadsheet Editor SDK component.
 
-[Blazor Code Snippet](code-snippet#add-a-syncfusion-spreadsheet-editor-sdk-component-in-the-blazor-application): Adds a Syncfusion® Spreadsheet Editor SDK component to the Blazor Application's Razor code editor.
+[Code Snippet](code-snippet): Adds a Syncfusion® Spreadsheet Editor SDK component to the Blazor Application's Razor code editor and .NET MAUI Application's XAML code editor.
 
-[.NET MAUI Code Snippet](code-snippet#add-syncfusion-spreadsheet-editor-sdk-component-in-the-net-maui-applications): Adds a Syncfusion® Spreadsheet Editor SDK component to the .NET MAUI Application's XAML code editor.

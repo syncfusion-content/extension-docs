@@ -1,4 +1,4 @@
----
+  ---
 layout: post
 title: Syncfusion® DOCX Editor SDK Extension for Visual Studio Code
 description: Learn here all about an introduction to the Syncfusion® DOCX Editor SDK extension for Visual Studio Code, which makes integration easy.
@@ -13,6 +13,6 @@ The Syncfusion® DOCX Editor SDK Extension for Visual Studio Code seamlessly int
 
 The Syncfusion® DOCX Editor SDK extension provides the following utilities in Visual Studio Code:
 
-[Project-Template](create-project): Creates Syncfusion® DOCX Editor SDK applications based on the platform (Blazor and .NET MAUI) with the required configuration for development with the Syncfusion® DOCX Editor SDK component.
+[Project Template](create-project): Creates Syncfusion® DOCX Editor SDK applications for the Blazor and .NET MAUI platforms with the required configuration for development with the Syncfusion® DOCX Editor SDK component.
 
-[Code Snippet](code-snippet): Adds Syncfusion® DOCX Editor SDK component code in the razor file of a Blazor Application at the required place.
+[Code Snippet](code-snippet): Adds Syncfusion® DOCX Editor SDK component code in the razor file of a Blazor Application and NET MAUI Application's XAML code editor at the required place.
