@@ -43,7 +43,7 @@ To incorporate the Syncfusion<sup>®</sup> Spreadsheet Editor SDK component into
 2. In the **Syncfusion® .NET MAUI Spreadsheet Editor Toolbox** window, drag the desired Spreadsheet Editor SDK component onto the XAML design surface.
 3. The component's XAML code, required namespaces, and NuGet packages are added automatically.
 
-   ![Syncfusion .NET MAUI Toolbox Wizard](images/ToolboxComponents.gif)
+   ![Syncfusion .NET MAUI Toolbox Wizard](images/ToolboxComponents.png)
 
 4. Build and run the application to verify the Spreadsheet Editor SDK component renders correctly on the selected target.
 

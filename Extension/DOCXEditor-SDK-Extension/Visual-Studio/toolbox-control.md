@@ -43,7 +43,7 @@ To incorporate the Syncfusion<sup>®</sup> DOCX Editor SDK component into your X
 2. In the **Syncfusion® .NET MAUI DOCX Editor Toolbox** window, drag the desired DOCX Editor SDK component onto the XAML design surface.
 3. The component's XAML code, required namespaces, and NuGet packages are added automatically.
 
-   ![Syncfusion .NET MAUI Toolbox Wizard](images/ToolboxComponents.gif)
+   ![Syncfusion .NET MAUI Toolbox Wizard](images/ToolboxComponents.png)
 
 4. Build and run the application to verify the DOCX Editor SDK component renders correctly on the selected target.
 
