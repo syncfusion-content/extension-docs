@@ -9,7 +9,7 @@ documentation: ug
 
 # Syncfusion® Spreadsheet Editor SDK Template Studio
 
-Syncfusion® provides the Spreadsheet Editor SDK Template Studio, which allows you to create a Syncfusion application based on the platform selection such as Blazor, WPF and Windows Forms using Syncfusion® Spreadsheet Editor SDK component. The Syncfusion® application is created with the required Syncfusion® NuGet references, namespaces, styles, and component render code. The Template Studio includes an easy-to-use project wizard that guides you through the process of creating an application with Syncfusion® Spreadsheet Editor SDK component.
+Syncfusion® provides the Spreadsheet Editor SDK Template Studio, which allows you to create a Syncfusion application based on the platform selection such as Blazor, .NET MAUI, WPF and Windows Forms using Syncfusion® Spreadsheet Editor SDK component. The Syncfusion® application is created with the required Syncfusion® NuGet references, namespaces, styles, and component render code. The Template Studio includes an easy-to-use project wizard that guides you through the process of creating an application with Syncfusion® Spreadsheet Editor SDK component.
 
 The steps below will assist you to create your **Syncfusion® Application** through **Visual Studio**:
 
@@ -95,6 +95,16 @@ N> Before use the Syncfusion® Project Template, check whether the Syncfusion® 
             | Syncfusion Blazor WebAssembly App | None, Individual Accounts and Microsoft Identity Platform |
             
             Click **Create** button. The Syncfusion® Blazor application has been created. The created Syncfusion® Blazor app has the Syncfusion NuGet packages, styles, and the render code for Syncfusion® Spreadsheet Editor SDK component.
+            
+    - .NET MAUI Platform
+
+        - **Configuration section**
+
+            You can select the required .NET version (.NET 10.0 or .NET 11.0) and themes.
+
+             ![Configuration](images/ConfigMaui.png)
+
+            Click **Create** button. The Syncfusion® Spreadsheet Editor SDK .NET MAUI application has been created and has the Syncfusion NuGet packages, styles, and the render code for Syncfusion® Spreadsheet Editor SDK component.
 
      - WPF and Windows Forms Platform
 
