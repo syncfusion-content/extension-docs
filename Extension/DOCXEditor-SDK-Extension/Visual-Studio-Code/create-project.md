@@ -154,6 +154,6 @@ The Syncfusion® DOCX Editor SDK Blazor application is configured with the lates
 
 - ## Component render code
 
-    The Syncfusion® Spreadsheet Editor SDK component render code is in the Xaml file.
+    The Syncfusion® Spreadsheet Editor SDK component render code is in the XAML file.
 
     ![FilesAdded](images/FileChangeMaui.png)

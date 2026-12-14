@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Toolbox Control | .NET MAUI | Spreadsheet Editor SDK | Syncfusion
-description: Syncfusion® Spreadsheet Editor SDK enables Syncfusion® .NET MAUI Spreadsheet Editor Toolbox control in your .NET MAUI application without coding in the Visual Studio.
+description: Syncfusion® Spreadsheet Editor SDK enables seamless integration of the .NET MAUI Spreadsheet Editor Toolbox control into Visual Studio applications.
 platform: extension
 control: Syncfusion Extensions
 documentation: ug
