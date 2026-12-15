@@ -9,7 +9,7 @@ documentation: ug
 
 # Syncfusion® DOCX Editor SDK Template Studio
 
-Syncfusion® provides the DOCX Editor SDK Template Studio, which allows you to create a Syncfusion application based on the platform selection, such as Blazor and WPF, using the Syncfusion® DOCX Editor SDK component. The Syncfusion® application is created with the required Syncfusion® NuGet references, namespaces, styles, and component render code. The Template Studio includes an easy-to-use project wizard that guides you through the process of creating an application with the Syncfusion® DOCX Editor SDK component.
+Syncfusion® provides the DOCX Editor SDK Template Studio, which allows you to create a Syncfusion application based on the platform selection, such as Blazor, .NET MAUI and WPF, using the Syncfusion® DOCX Editor SDK component. The Syncfusion® application is created with the required Syncfusion® NuGet references, namespaces, styles, and component render code. The Template Studio includes an easy-to-use project wizard that guides you through the process of creating an application with the Syncfusion® DOCX Editor SDK component.
 
 The steps below will assist you in creating your **Syncfusion® Application** through **Visual Studio**:
 
@@ -95,6 +95,16 @@ N> Before using the Syncfusion® Project Template, check whether the Syncfusion�
             | Syncfusion Blazor WebAssembly App | None, Individual Accounts, and Microsoft Identity Platform |
             
             Click the **Create** button. The Syncfusion® Blazor application has been created. The created Syncfusion® Blazor app has the Syncfusion NuGet packages, styles, and the render code for the Syncfusion® DOCX Editor SDK component.
+
+     - .NET MAUI Platform
+
+        - **Configuration section**
+
+            You can select the required .NET version (.NET 10.0 or .NET 11.0) and themes.
+
+             ![Configuration](images/ConfigMaui.png)
+
+            Click **Create** button. The Syncfusion® DOCX Editor SDK .NET MAUI application has been created and has the Syncfusion NuGet packages, styles, and the render code for Syncfusion® DOCX Editor SDK component.
 
      - WPF Platform
 

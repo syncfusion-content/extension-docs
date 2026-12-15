@@ -1,19 +1,22 @@
 ---
 layout: post
-title: Essential® UI Kit for .NET MAUI in JetBrains Rider | Syncfusion
-description: The Essential® UI Kit for .NET MAUI Plugin enables you to easily add templates for quickly building customizable cross-platform user interfaces in .NET MAUI.
+title: .NET MAUI Plugins for JetBrains Rider Overview | Syncfusion®
+description: Explore Syncfusion .NET MAUI Plugins for JetBrains Rider to create .NET MAUI apps with Syncfusion components and UI Kit templates.
 platform: extension
 control: Syncfusion Extensions
 documentation: ug
 ---
 
-# Essential® UI Kit for .NET MAUI Plugin - JetBrains Rider
+# Overview of Syncfusion® .NET MAUI Plugins for JetBrains Rider
 
-## Overview
+Syncfusion® provides two plugins for .NET MAUI development in JetBrains Rider. Each plugin covers a different stage of the work, so you can install one or both.
 
-The **Essential® UI Kit for .NET MAUI** offers a collection of ready-to-use XAML templates that help developers quickly build modern, cross-platform user interfaces. It follows a structured architecture with clear separation of View, ViewModel, and Model layers, making it easier to implement business logic and customize existing UI designs. The UI Kit also requires the integration of Syncfusion® NuGet packages for full functionality.
+* **.NET MAUI Extensions - Syncfusion®** creates a new .NET MAUI applications that use Syncfusion® .NET MAUI components. The plugin adds the required NuGet packages, namespaces, and rendering code for the components you select, so you can run the application right after you create it.
+
+* **Essential® UI Kit for .NET MAUI - Syncfusion®** adds ready-to-use XAML page templates to an existing .NET MAUI project. Each template follows a structured architecture with separate View, ViewModel, and Model layers, which makes it easier to add business logic and customize the design. The templates use Syncfusion® NuGet packages, which the plugin adds to the project.
 
 ## Table of contents
 
-* [Download and Installation](download-and-installation.md) – Install the plugin from the JetBrains Marketplace or from disk.
+* [Download and Installation](download-and-installation.md) – Install the plugins from the JetBrains Marketplace or from disk.
+* [Create Project](create-project.md) – Creates a Syncfusion® .NET MAUI application with the required Syncfusion® components and configuration.
 * [Essential® UI Kit for .NET MAUI](Essential-UI-Kit.md) – Add ready-to-use XAML templates to your .NET MAUI project.
